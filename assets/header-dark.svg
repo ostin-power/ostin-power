@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-labelledby="t d">
   <title id="t">Simone Ostini</title>
-  <desc id="d">Software engineer and tech lead in Milan. A guitar waveform decays into a metrics chart.</desc>
+  <desc id="d">Software engineer and engineering manager in Milan. A guitar waveform decays into a metrics chart.</desc>
   <style>
     /* Resting state is fully drawn; animations only play the entrance (fill-mode: backwards),
        so a renderer without CSS animation still shows the complete graphic. */
@@ -42,7 +42,7 @@
     <rect width="1280" height="340" fill="url(#grid)" opacity=".28" mask="url(#gridMask)"/>
   </g>
 
-  <text x="64" y="98" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" letter-spacing="2.4" fill="#f0a33a">SOFTWARE ENGINEER · TECH LEAD</text>
+  <text x="64" y="98" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" letter-spacing="2.4" fill="#f0a33a">SOFTWARE ENGINEER · ENGINEERING MANAGER</text>
   <text x="62" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-1.5" fill="#e6edf3">Simone Ostini</text>
   <text x="64" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="21" fill="#8b949e">I build backend platforms and the teams that run them.</text>
   <text x="64" y="282" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="1.2" fill="#8b949e">MILAN, IT  ·  BACKEND  ·  DATA  ·  PLATFORMS  ·  PEOPLE</text>

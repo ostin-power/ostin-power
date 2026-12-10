@@ -1,7 +1,7 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img alt="Simone Ostini — software engineer and tech lead, Milan" src="assets/header-light.svg" width="100%">
+    <img alt="Simone Ostini — software engineer and engineering manager, Milan" src="assets/header-light.svg" width="100%">
   </picture>
 </p>
 
@@ -11,7 +11,7 @@ I started out as a backend developer: APIs, databases, and more `docker compose 
 Like every backend developer, at some point I built a URL shortener. I'm fairly sure it's a legal requirement.
 
 Somewhere along the way I went from writing the code, to reviewing it, to explaining why we're writing it in the first place.
-Today I'm a tech lead, and I still keep one hand on the keyboard.
+Today I'm an engineering manager, and I still keep one hand on the keyboard.
 
 What I enjoy most are systems with a lot of data flowing through them: collectors, pipelines, time-series stores and the dashboards at the end.
 And the unglamorous infrastructure that keeps all of it up, so that nobody gets paged at 3 a.m.
