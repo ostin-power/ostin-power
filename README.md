@@ -51,4 +51,4 @@ Motorcycles whenever the Milan weather allows, which is less often than I'd like
 
 ### Say hi
 
-The best place to find me is [LinkedIn](https://www.linkedin.com/in/simone-ostini-4a4082147/).
+The best place to find me is [LinkedIn](https://www.linkedin.com/in/simoneostini).
