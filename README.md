@@ -1,22 +1,43 @@
-# About Me:
-I'm currently a backend engineer<br>Passionate coder<br>Guitarist and musician composer<br>Motorcycles lover
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img alt="Simone Ostini — software engineer and tech lead, Milan" src="assets/header-light.svg" width="100%">
+  </picture>
+</p>
 
+Software engineer turned tech lead, still hands-on.
+I like backend systems with a lot of data flowing through them, the unglamorous infrastructure that keeps them up, and the people who build them.
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/SimoneOstini) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/__osti) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/simone-ostini-4a4082147/) 
+### Now
 
-# 💻 Tech Stack:
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Sever-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ostin-power&theme=dracula&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=ostin-power&theme=dracula&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ostin-power&theme=dracula&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+- Leading a small team that builds a data-heavy platform, from collectors to dashboards
+- Turning team habits into lightweight process: decision records, runbooks, review rules
+- Still reviewing code and owning architecture, not just the roadmap
 
-### ✍️ Random Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<sub>Updated December 2026</sub>
 
+### How I work
 
----
-[![](https://visitcount.itsvg.in/api?id=ostin-power&icon=0&color=0)](https://visitcount.itsvg.in)
+1. **Contracts first.** APIs are specified before they are built, so teams can work in parallel.
+2. **Write the why down.** Decisions live in short records, not in chat threads.
+3. **If you can't see it, it isn't done.** Logs, metrics and traces ship with the feature.
+4. **Small changes, fast reviews.** Easy to review, easy to roll back.
+5. **No heroes.** Nothing important should depend on a single person.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Toolbox
+
+<table>
+  <tr><td><b>Languages</b></td><td>PHP&nbsp;· Python&nbsp;· TypeScript&nbsp;· JavaScript&nbsp;· C++</td></tr>
+  <tr><td><b>Frameworks</b></td><td>Laravel&nbsp;· Django&nbsp;· Node.js&nbsp;· Vue&nbsp;· Astro&nbsp;· Tailwind</td></tr>
+  <tr><td><b>Data</b></td><td>PostgreSQL&nbsp;· ClickHouse&nbsp;· Kafka&nbsp;· Redis&nbsp;· MySQL</td></tr>
+  <tr><td><b>Platform</b></td><td>Docker&nbsp;· Kubernetes&nbsp;· Helm&nbsp;· Argo CD&nbsp;· GitLab CI&nbsp;· Nginx&nbsp;· Linux</td></tr>
+  <tr><td><b>Observability</b></td><td>Grafana&nbsp;· Prometheus&nbsp;· Loki&nbsp;· Tempo</td></tr>
+</table>
+
+### Off the clock
+
+Guitarist and songwriter. Motorcycles whenever the weather allows.
+
+### Elsewhere
+
+[LinkedIn](https://www.linkedin.com/in/simone-ostini-4a4082147/) · Milan, Italy
