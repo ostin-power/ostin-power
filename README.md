@@ -5,26 +5,36 @@
   </picture>
 </p>
 
-Software engineer turned tech lead, still hands-on.
-I like backend systems with a lot of data flowing through them, the unglamorous infrastructure that keeps them up, and the people who build them.
+### Hi, I'm Simone 👋
 
-### Now
+I started out as a backend developer: APIs, databases, and more `docker compose up` than I'd like to admit.
+Like every backend developer, at some point I built a URL shortener. I'm fairly sure it's a legal requirement.
 
-- Leading a small team that builds a data-heavy platform, from collectors to dashboards
-- Turning team habits into lightweight process: decision records, runbooks, review rules
-- Still reviewing code and owning architecture, not just the roadmap
+Somewhere along the way I went from writing the code, to reviewing it, to explaining why we're writing it in the first place.
+Today I'm a tech lead, and I still keep one hand on the keyboard.
 
-<sub>Updated December 2026</sub>
+What I enjoy most are systems with a lot of data flowing through them: collectors, pipelines, time-series stores and the dashboards at the end.
+And the unglamorous infrastructure that keeps all of it up, so that nobody gets paged at 3 a.m.
 
-### How I work
+### What I'm up to
 
-1. **Contracts first.** APIs are specified before they are built, so teams can work in parallel.
-2. **Write the why down.** Decisions live in short records, not in chat threads.
-3. **If you can't see it, it isn't done.** Logs, metrics and traces ship with the feature.
-4. **Small changes, fast reviews.** Easy to review, easy to roll back.
-5. **No heroes.** Nothing important should depend on a single person.
+- Leading the team behind a data-heavy platform, from the collectors at the edge to the dashboards people stare at in meetings
+- Turning "we've always done it this way" into things written down: decision records, runbooks, review rules
+- Still reviewing code and drawing architecture boxes. The arrows are the hard part.
+
+<sub>Last updated December 2026</sub>
+
+### How I like to work
+
+1. **Contracts first.** The API spec comes before the code, so frontend and backend can argue about it early, while it's cheap.
+2. **Write the why down.** Decisions go in a short record, not in a chat thread nobody will ever find again.
+3. **If you can't see it, it isn't done.** Logs, metrics and traces ship with the feature, not after the first incident.
+4. **Small changes, fast reviews.** A 40-line PR gets a real review. A 4,000-line PR gets "LGTM".
+5. **No heroes.** If only one person can fix it, that's not a hero, that's a risk.
 
 ### Toolbox
+
+What I reach for on a normal day. PHP included, unapologetically.
 
 <table>
   <tr><td><b>Languages</b></td><td>PHP&nbsp;· Python&nbsp;· TypeScript&nbsp;· JavaScript&nbsp;· C++</td></tr>
@@ -36,8 +46,9 @@ I like backend systems with a lot of data flowing through them, the unglamorous 
 
 ### Off the clock
 
-Guitarist and songwriter. Motorcycles whenever the weather allows.
+Guitar player and songwriter, with an amp that goes louder than strictly necessary.
+Motorcycles whenever the Milan weather allows, which is less often than I'd like.
 
-### Elsewhere
+### Say hi
 
-[LinkedIn](https://www.linkedin.com/in/simone-ostini-4a4082147/) · Milan, Italy
+The best place to find me is [LinkedIn](https://www.linkedin.com/in/simone-ostini-4a4082147/).
